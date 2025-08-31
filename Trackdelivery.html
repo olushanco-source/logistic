@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Your Item</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    input, button {
+      padding: 10px;
+      font-size: 16px;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>📦 Track Your Item</h1>
+  <input type="text" id="trackingId" placeholder="Enter Tracking ID">
+  <button onclick="trackItem()">Track</button>
+  <p id="error" style="color: red;"></p>
+
+ <script>
+  function trackItem() {
+    const trackingId = document.getElementById('trackingId').value.trim().toUpperCase();
+    const error = document.getElementById("error");
+
+    // Redirect based on the ID
+    switch (trackingId) {
+      case "ABC123":
+        window.location.href = "abc123.html";
+        break;
+      case "XYZ789":
+        window.location.href = "xyz789.html";
+        break;
+      case "LMN456":
+        window.location.href = "lmn456.html";
+        break;
+      default:
+        error.textContent = "Tracking ID not found ❌";
+    }
+  }
+</script> 
+
+</body>
+</html>

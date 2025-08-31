@@ -1,0 +1,58 @@
+#logo{
+width: 150px;
+height: 100px;
+}
+.nav-section a{
+    display: flex;
+    gap:10px;
+    font-size: 20px;
+    padding: 10px;
+    text-decoration: none;
+    
+}
+.nav-section li{
+    list-style: none;
+
+}
+.nav-section a:hover{
+    font-size:30px;
+}
+
+#A1{
+    float: left;
+    margin-left: right 10px;
+    color: blue;
+
+}
+#A2{
+height:90vh;
+width: 100%;
+max-width: 100%;
+display: block;
+
+}
+#A3{
+    font-weight: bold;
+}
+.top{
+    font-family:rajdhani ;
+}
+.emoji{
+display: flex;
+    justify-content: center; /* Horizontal center */
+    align-items: center;     /* Vertical center */
+    height: 10vh;           /* Full viewport height */
+    margin: 0;
+    font-size: 48px;
+
+}
+.top1{
+    text-align: center;
+}
+
+#A4{
+    text-align: center;
+}
+#B1{
+    text-shadow: 10 10 10;
+}
